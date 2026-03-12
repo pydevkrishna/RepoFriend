@@ -1,0 +1,11 @@
+fastapi==0.115.12
+uvicorn[standard]==0.34.0
+sqlalchemy==2.0.47
+asyncpg==0.30.0
+pydantic-settings==2.8.1
+firebase-admin==6.8.0
+qdrant-client==1.14.2
+google-genai==1.7.0
+python-dotenv==1.0.1
+protobuf<7
+fastembed==0.7.4

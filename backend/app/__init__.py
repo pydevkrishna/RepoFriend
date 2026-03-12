@@ -1,0 +1,1 @@
+"""RepoFriend backend application package."""
